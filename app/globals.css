@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  overflow-x: hidden;
+  width: 100%;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  width: 100%;
+  position: relative;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Swiper Custom Styles */
+.swiper-pagination-bullet {
+  background: #0284c7 !important;
+  opacity: 0.5 !important;
+  width: 12px !important;
+  height: 12px !important;
+  transition: all 0.3s !important;
+}
+
+.swiper-pagination-bullet-active {
+  opacity: 1 !important;
+  width: 24px !important;
+  background: #0284c7 !important;
+}
+
+.swiper-pagination {
+  bottom: 0 !important;
+}
+
+/* Smooth scroll indicator */
+@keyframes fadeInOut {
+  0%, 100% { opacity: 0.3; }
+  50% { opacity: 1; }
+}
+
+.scroll-indicator {
+  animation: fadeInOut 2s ease-in-out infinite;
+}
+.emoji-select {
+  font-family: "Segoe UI Emoji", "Apple Color Emoji", sans-serif !important;
+}
+
+
